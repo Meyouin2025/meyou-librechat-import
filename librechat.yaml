@@ -257,3 +257,13 @@ mcpServers:
       CF-Access-Client-Secret: '${QWEN_CF_ACCESS_CLIENT_SECRET}'
     timeout: 120000
     serverInstructions: false
+
+  meyou-aider:
+    type: streamable-http
+    url: 'https://aider-mcp.meyoustudios.com/mcp'
+    requiresOAuth: false
+    headers:
+      CF-Access-Client-Id: '${AIDER_MCP_CLIENT_ID}'
+      CF-Access-Client-Secret: '${AIDER_MCP_CLIENT_SECRET}'
+    timeout: 300000
+    serverInstructions: false
