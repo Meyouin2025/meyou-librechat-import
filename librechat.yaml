@@ -259,6 +259,15 @@ endpoints:
       modelDisplayLabel: 'Qwen SP'
 
 mcpServers:
+  meyou-github:
+    type: streamable-http
+    url: 'https://api.githubcopilot.com/mcp/'
+    requiresOAuth: false
+    headers:
+      Authorization: 'Bearer ${GITHUB_MCP_TOKEN}'
+    timeout: 60000
+    serverInstructions: true
+
   meyou-hands:
     type: streamable-http
     url: 'https://meyou-mcp-v2.meyoustudio0.workers.dev/mcp'
