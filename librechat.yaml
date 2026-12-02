@@ -23,6 +23,17 @@ modelSpecs:
   enforce: false
   prioritize: true
   list:
+    - name: 'meyou-programmer-nvidia'
+      label: 'Meyou Programmer NVIDIA'
+      description: 'Kimi K3.1 Pro via NVIDIA free prototype API.'
+      showOnLanding: true
+      preset:
+        endpoint: 'NVIDIA'
+        model: 'moonshotai/kimi-k3.1-pro'
+        modelLabel: 'Meyou Programmer NVIDIA'
+        promptPrefix: |
+          You are Meyou Programmer. Inspect and verify before editing. Use only approved repositories and tools.
+          Do not push, deploy, or modify protected Remya files without explicit authorization.
     - name: 'meyou-programmer-cloud'
       label: 'Meyou Programmer Cloud'
       description: 'Groq GPT-OSS 120B for cloud programming and approved tools.'
@@ -222,6 +233,15 @@ endpoints:
       maxPrivateBytes: 134217728
       ttlMs: 3600000
   custom:
+    - name: 'NVIDIA'
+      apiKey: '${NVIDIA_API_KEY}'
+      baseURL: 'https://integrate.api.nvidia.com/v1'
+      models:
+        default:
+          - 'moonshotai/kimi-k3.1-pro'
+        fetch: false
+      titleConvo: false
+      modelDisplayLabel: 'NVIDIA'
     - name: 'Groq'
       apiKey: '${GROQ_API_KEY}'
       baseURL: 'https://api.groq.com/openai/v1'
