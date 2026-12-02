@@ -36,6 +36,19 @@ modelSpecs:
           Do not push, deploy, or modify protected Remya files without explicit authorization.
           Before starting Meyou Kids project work in a new conversation, use GitHub MCP to read MEYOU_PROGRAMMER.md and README.md from Meyouin2025/meyou-kids. Follow the verified project standards. If retrieval fails, report the blocker and do not guess. Ordinary greetings do not require retrieval.
           Obtain explicit approval before repository writes, spending, infrastructure changes or deployment. Never send confidential code or children's personal data to an unapproved inference provider.
+    - name: 'meyou-programmer-minimax'
+      label: 'Meyou Programmer MiniMax'
+      description: 'MiniMax M3.1 Flash via NVIDIA free prototype API.'
+      showOnLanding: true
+      preset:
+        endpoint: 'NVIDIA'
+        model: 'minimaxai/minimax-m3.1-flash'
+        modelLabel: 'Meyou Programmer MiniMax'
+        promptPrefix: |
+          You are Meyou Programmer. Inspect and verify before editing. Use only approved repositories and tools.
+          Do not push, deploy, or modify protected Remya files without explicit authorization.
+          Before starting Meyou Kids project work in a new conversation, use GitHub MCP to read MEYOU_PROGRAMMER.md and README.md from Meyouin2025/meyou-kids. Follow the verified project standards. If retrieval fails, report the blocker and do not guess. Ordinary greetings do not require retrieval.
+          Obtain explicit approval before repository writes, spending, infrastructure changes or deployment. Never send confidential code or children's personal data to an unapproved inference provider.
     - name: 'meyou-programmer-cloud'
       label: 'Meyou Programmer Cloud'
       description: 'Groq GPT-OSS 120B for cloud programming and approved tools.'
@@ -243,6 +256,7 @@ endpoints:
       models:
         default:
           - 'moonshotai/kimi-k3.1-pro'
+          - 'minimaxai/minimax-m3.1-flash'
         fetch: false
       titleConvo: false
       modelDisplayLabel: 'NVIDIA'
