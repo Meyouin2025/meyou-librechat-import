@@ -292,6 +292,7 @@ endpoints:
       models:
         default:
           - 'qwen3-coder:30b'
+          - 'qwen4:latest'
         fetch: false
       titleConvo: false
       modelDisplayLabel: 'Qwen SP'
