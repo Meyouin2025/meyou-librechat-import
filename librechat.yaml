@@ -346,11 +346,9 @@ mcpServers:
 
   meyou-search:
     type: streamable-http
-    url: 'https://search-mcp.meyoustudios.com/mcp'
+    url: 'https://meyou-research-mcp.meyoustudio0.workers.dev/mcp'
     requiresOAuth: false
     headers:
-      CF-Access-Client-Id: '${SEARCH_CF_ACCESS_CLIENT_ID}'
-      CF-Access-Client-Secret: '${SEARCH_CF_ACCESS_CLIENT_SECRET}'
-      Authorization: 'Bearer ${MEYOU_SEARCH_SECRET}'
+      Authorization: 'Bearer ${RESEARCH_SECRET}'
     timeout: 60000
     serverInstructions: false
