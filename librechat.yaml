@@ -353,3 +353,13 @@ mcpServers:
       Authorization: 'Bearer ${MEYOU_SEARCH_SECRET}'
     timeout: 60000
     serverInstructions: false
+
+  meyou-tools:
+    type: streamable-http
+    url: 'https://meyou-tools-mcp.meyoustudio0.workers.dev/mcp'
+    requiresOAuth: false
+    headers:
+      CF-Access-Client-Id: '${SEARCH_CF_ACCESS_CLIENT_ID}'
+      CF-Access-Client-Secret: '${SEARCH_CF_ACCESS_CLIENT_SECRET}'
+    timeout: 120000
+    serverInstructions: false
