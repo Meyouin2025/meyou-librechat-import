@@ -347,9 +347,9 @@ mcpServers:
 
   meyou-search:
     type: streamable-http
-    url: 'https://meyou-research-mcp.meyoustudio0.workers.dev/mcp'
+    url: 'https://meyou-search-mcp.meyoustudio0.workers.dev/mcp'
     requiresOAuth: false
     headers:
-      Authorization: 'Bearer ${RESEARCH_SECRET}'
+      Authorization: 'Bearer ${MEYOU_SEARCH_SECRET}'
     timeout: 60000
     serverInstructions: false
