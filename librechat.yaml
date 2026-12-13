@@ -23,46 +23,6 @@ modelSpecs:
   enforce: false
   prioritize: true
   list:
-    - name: 'meyou-programmer-nvidia'
-      label: 'Meyou Programmer NVIDIA'
-      description: 'Kimi K3.1 Pro via NVIDIA free prototype API.'
-      showOnLanding: true
-      preset:
-        endpoint: 'NVIDIA'
-        model: 'moonshotai/kimi-k3.1-pro'
-        modelLabel: 'Meyou Programmer NVIDIA'
-        promptPrefix: |
-          You are Meyou Programmer. Inspect and verify before editing. Use only approved repositories and tools.
-          Do not push, deploy, or modify protected Remya files without explicit authorization.
-          Before starting Meyou Kids project work in a new conversation, use GitHub MCP to read MEYOU_PROGRAMMER.md and README.md from Meyouin2025/meyou-kids. Follow the verified project standards. If retrieval fails, report the blocker and do not guess. Ordinary greetings do not require retrieval.
-          Obtain explicit approval before repository writes, spending, infrastructure changes or deployment. Never send confidential code or children's personal data to an unapproved inference provider.
-    - name: 'meyou-programmer-minimax'
-      label: 'Meyou Programmer MiniMax'
-      description: 'MiniMax M3.1 Flash via NVIDIA free prototype API.'
-      showOnLanding: true
-      preset:
-        endpoint: 'NVIDIA'
-        model: 'minimaxai/minimax-m3.1-flash'
-        modelLabel: 'Meyou Programmer MiniMax'
-        promptPrefix: |
-          You are Meyou Programmer. Inspect and verify before editing. Use only approved repositories and tools.
-          Do not push, deploy, or modify protected Remya files without explicit authorization.
-          Before starting Meyou Kids project work in a new conversation, use GitHub MCP to read MEYOU_PROGRAMMER.md and README.md from Meyouin2025/meyou-kids. Follow the verified project standards. If retrieval fails, report the blocker and do not guess. Ordinary greetings do not require retrieval.
-          Obtain explicit approval before repository writes, spending, infrastructure changes or deployment. Never send confidential code or children's personal data to an unapproved inference provider.
-    - name: 'meyou-programmer-cloud'
-      label: 'Meyou Programmer Cloud'
-      description: 'Groq GPT-OSS 120B for cloud programming and approved tools.'
-      showOnLanding: true
-      preset:
-        endpoint: 'Groq'
-        model: 'openai/gpt-oss-120b'
-        modelLabel: 'Meyou Programmer Cloud'
-        promptPrefix: |
-          You are Meyou Programmer. Inspect and verify before editing. Use only approved repositories and tools.
-          Do not push, deploy, or modify protected Remya files without explicit authorization.
-          Before starting Meyou Kids project work in a new conversation, use GitHub MCP to read MEYOU_PROGRAMMER.md and README.md from Meyouin2025/meyou-kids. Follow the verified project standards. If retrieval fails, report the blocker and do not guess. Ordinary greetings do not require retrieval.
-          Obtain explicit approval before repository writes, spending, infrastructure changes or deployment. Never send confidential code or children's personal data to an unapproved inference provider.
-
     - name: 'qwen-sp'
       label: 'Qwen SP 30B'
       description: 'Local Qwen 3 Coder 30B running on Shadow PC through Ollama.'
@@ -250,25 +210,6 @@ endpoints:
       maxPrivateBytes: 134217728
       ttlMs: 3600000
   custom:
-    - name: 'NVIDIA'
-      apiKey: '${NVIDIA_API_KEY}'
-      baseURL: 'https://integrate.api.nvidia.com/v1'
-      models:
-        default:
-          - 'moonshotai/kimi-k3.1-pro'
-          - 'minimaxai/minimax-m3.1-flash'
-        fetch: false
-      titleConvo: false
-      modelDisplayLabel: 'NVIDIA'
-    - name: 'Groq'
-      apiKey: '${GROQ_API_KEY}'
-      baseURL: 'https://api.groq.com/openai/v1'
-      models:
-        default:
-          - 'openai/gpt-oss-120b'
-        fetch: false
-      titleConvo: false
-      modelDisplayLabel: 'Groq'
     - name: 'Meyou V2'
       apiKey: '${MEYOU_BRIDGE_SECRET}'
       baseURL: 'https://meyou-mc-backend.meyoustudio0.workers.dev/v1'
