@@ -238,6 +238,13 @@ endpoints:
       modelDisplayLabel: 'Qwen SP'
 
 mcpServers:
+  meyou-portal:
+    type: streamable-http
+    url: 'https://mcp-portal.meyoustudios.com/mcp'
+    headers:
+      CF-Access-Client-Id: '${QWEN_CF_ACCESS_CLIENT_ID}'
+      CF-Access-Client-Secret: '${QWEN_CF_ACCESS_CLIENT_SECRET}'
+    timeout: 120000
   meyou-image-studio:
     type: streamable-http
     url: 'https://meyou-mcp.meyoustudio0.workers.dev/mcp'
