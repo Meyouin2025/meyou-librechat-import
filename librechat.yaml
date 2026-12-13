@@ -238,6 +238,15 @@ endpoints:
       modelDisplayLabel: 'Qwen SP'
 
 mcpServers:
+  meyou-image-studio:
+    type: streamable-http
+    url: 'https://meyou-mcp.meyoustudio0.workers.dev/mcp'
+    requiresOAuth: false
+    headers:
+      Authorization: 'Bearer ${MEYOU_IMAGE_SECRET}'
+    timeout: 120000
+    serverInstructions: false
+
   meyou-research:
     type: streamable-http
     url: 'https://meyou-research-mcp.meyoustudio0.workers.dev/mcp'
