@@ -239,6 +239,7 @@ endpoints:
 
 mcpServers:
   meyou-portal:
+    requiresOAuth: false
     type: streamable-http
     url: 'https://mcp-portal.meyoustudios.com/mcp'
     headers:
