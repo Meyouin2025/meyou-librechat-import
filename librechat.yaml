@@ -25,11 +25,11 @@ modelSpecs:
   list:
     - name: 'qwen-sp'
       label: 'Qwen SP 30B'
-      description: 'Local Qwen 3 Coder 30B running on Shadow PC through Ollama.'
+      description: 'Local Qwen 3 30B running on Shadow PC through Ollama.'
       showOnLanding: true
       preset:
         endpoint: 'Qwen SP'
-        model: 'qwen3-coder:30b'
+        model: 'qwen3:30b'
         modelLabel: 'Qwen SP 30B'
 
     - name: 'meyou-main'
@@ -232,6 +232,7 @@ endpoints:
         CF-Access-Client-Secret: '${QWEN_CF_ACCESS_CLIENT_SECRET}'
       models:
         default:
+          - 'qwen3:30b'
           - 'qwen3-coder:30b'
         fetch: false
       titleConvo: false
