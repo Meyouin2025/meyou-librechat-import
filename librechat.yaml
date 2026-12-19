@@ -322,3 +322,13 @@ mcpServers:
       CF-Access-Client-Secret: '${SEARCH_CF_ACCESS_CLIENT_SECRET}'
     timeout: 120000
     serverInstructions: false
+
+  meyou-knowledge:
+    type: streamable-http
+    url: 'https://meyou-knowledge-mcp.meyoustudio0.workers.dev/mcp'
+    requiresOAuth: false
+    headers:
+      Authorization: 'Bearer ${KNOWLEDGE_MCP_SECRET}'
+    timeout: 60000
+    initTimeout: 15000
+    serverInstructions: false
