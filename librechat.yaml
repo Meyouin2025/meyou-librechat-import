@@ -256,6 +256,16 @@ endpoints:
       titleConvo: false
       modelDisplayLabel: 'Qwen SP'
 
+    - name: 'Meyou GPT'
+      apiKey: '${MEYOU_GPT_API_KEY}'
+      baseURL: 'https://api.openai.com/v1'
+      models:
+        default:
+          - 'gpt-4.1'
+        fetch: true
+      titleConvo: false
+      modelDisplayLabel: 'Meyou GPT'
+
 mcpServers:
   meyou-portal:
     requiresOAuth: false
